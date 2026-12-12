@@ -7,3 +7,23 @@ Articles about RPCC:
 https://www.tccld.org/regent-park-catering-collective/
 
 https://www.cbc.ca/news/canada/toronto/regent-park-catering-collective-cooking-up-community-profit-1.2883755
+
+
+
+## Media Coverage & References
+
+### CBC News — *Regent Park catering collective cooking up community profit* (Dec. 31, 2014)
+* **Original Article:** [CBC News Toronto](https://www.cbc.ca/news/canada/toronto/regent-park-catering-collective-cooking-up-community-profit-1.2883755)
+* **Permanent Archive Link:** [Wayback Machine Snapshot](https://web.archive.org/web/20261212042436/https://www.cbc.ca/news/canada/toronto/regent-park-catering-collective-cooking-up-community-profit-1.2883755)
+
+**Summary:**
+Founded in late 2013 with the help of community organizer Sureya Ibrahim and food-safety training from Toronto Public Health and Paintbox Bistro, the Regent Park Catering Collective grew to ~50 women—primarily newcomers and stay-at-home mothers—catering homemade international dishes for major clients such as the Toronto District School Board and the federal Liberals.
+
+**Key Quotes:**
+> *"This is the first time many will also be bringing money to their families. And now moms can buy anything for their children."*  
+> — **Sureya Ibrahim**, Community Organizer
+
+> *"We'll be asking some of our talented home cooks to actually make the transition to preparing food items for us to sell on our menu."*  
+> — **Chris Klugman**, Chef & Partner, Paintbox Bistro
+
+*Note: Member Roman Mulugetta also highlighted that the biggest personal reward of serving her signature northeast African sambusas at catered events was feeling "valued" for her culinary skill.*
